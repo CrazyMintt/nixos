@@ -26,6 +26,13 @@
     autodetect = true;
     notifications.wall.enable = true;
   };
+
+  services.cron = {
+    enable = true;
+    systemCronJobs = [
+      "0 3 * * *  root   /mnt/Sync.sh"
+    ];
+  };
   
   services.forgejo = {
     enable = true;
@@ -57,7 +64,6 @@
     hostName = "server.tailf054ea.ts.net";
     https = false;
     datadir = "/mnt/hd1/nextcloud";
-    config.adminpassFile = "/etc/nextcloud-admin-pass";
     config.dbtype = "pgsql";
     config.dbhost = "/run/postgresql";
     database.createLocally = true;
@@ -96,5 +102,9 @@
   users.users.bruno.extraGroups = [ "wheel" ];
   users.users.bruno.openssh.authorizedKeys.keys = [
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHZsgeQI65IWupcDbqO5Z7RPT+fttg6jHxfxCgb+EZuK brunoopuszkamachado@gmail.com"
+  ];
+
+  users.users.bruno.packages = with pkgs; [
+    rsync
   ];
 }
