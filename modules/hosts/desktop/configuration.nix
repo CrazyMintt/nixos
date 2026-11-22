@@ -16,7 +16,9 @@
   services.xserver.videoDrivers = [ "nvidia" ];
 
   users.users.bruno.packages = with pkgs; [
+    hydralauncher
     protonup-qt
+    rpcs3
   ];
 
   home-manager.users.bruno = { ... }: {
