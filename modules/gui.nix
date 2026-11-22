@@ -40,7 +40,7 @@ in
       };
       input = {
         keyboard.layout = "br";
-        focus.follows_mouse = true;
+        focus.follows_mouse = "always";
         touchpad.natural_scroll = true;
       };
       output = {
