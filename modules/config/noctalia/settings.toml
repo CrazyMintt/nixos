@@ -1,4 +1,4 @@
-config_version = 16
+config_version = 20
 
 [audio]
 enable_notification_sounds = false
@@ -161,7 +161,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "hyprland", "kitty" ]
+    builtin_ids = [ "btop", "kitty" ]
     community_ids = [ "zed", "yazi" ]
 
 [wallpaper]
