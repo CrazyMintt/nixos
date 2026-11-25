@@ -4,6 +4,7 @@ let
   spicetify = inputs.spicetify-nix.lib.mkSpicetify pkgs {
   };
   spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.system};
+  opentubex = inputs.opentubex.packages.${pkgs.stdenv.hostPlatform.system}.opentubex;
 in
 
 {
@@ -30,6 +31,9 @@ in
     gnome-obfuscate
     libreoffice
     networkmanagerapplet
+
+    # --- Media ---
+    opentubex
 
     # --- Notes ---
     obsidian

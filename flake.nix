@@ -20,6 +20,8 @@
 
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
 
+    opentubex.url = "github:OpenTubeX/nix";
+
     deploy-rs = {
       url = "github:serokell/deploy-rs";
       inputs.nixpkgs.follows = "nixpkgs";
