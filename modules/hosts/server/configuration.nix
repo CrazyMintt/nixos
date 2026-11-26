@@ -1,7 +1,7 @@
 { config, lib, pkgs, ... }:
 
 {
-  imports = [ ../../programs/opentubex.nix ];
+  imports = [ ../../programs/opentubex-sync.nix ];
 
   # --- Boot (legacy BIOS) ---
   boot.loader.systemd-boot.enable = lib.mkForce false;

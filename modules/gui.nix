@@ -64,7 +64,7 @@ in
         "Mod+C" = "spawn ${vars.guiEditor}";
         "Mod+Shift+C" = "spawn ${vars.guiEditor} ~/.dotfiles";
         "Mod+K" = "spawn keepassxc";
-        "Mod+Y" = "spawn freetube";
+        "Mod+Y" = "spawn opentubex";
         "Mod+O" = "spawn obsidian";
         "Ctrl+Shift+Escape" = "spawn ${vars.terminal} -e btop";
 
