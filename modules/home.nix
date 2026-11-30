@@ -4,7 +4,7 @@
 {
   home.username = "bruno";
   home.homeDirectory = "/home/bruno";
-  home.stateVersion = "25.11";
+  home.stateVersion = "26.11";
 
   imports = [
     ./shell.nix
