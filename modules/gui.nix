@@ -102,6 +102,8 @@ in
         "Mod+Alt+9" = "window-move-to-workspace 9";
         "Mod+Alt+0" = "window-move-to-workspace 10";
 
+        "Mod+Space" = "window-toggle-floating";
+
         # --- Scrathpad ---
         "Mod+S" = "scratchpad-toggle";
         "Mod+Alt+S" = "window-move-to-scratchpad";
