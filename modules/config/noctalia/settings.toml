@@ -65,8 +65,8 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@DP-2", "loc
     cx = 960.0
     cy = 961.0
     output = "DP-2"
-    placement_height = 0.0
-    placement_width = 0.0
+    placement_height = 1080.0
+    placement_width = 1920.0
     rotation = 0.0
     type = "login_box"
 
@@ -82,6 +82,8 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@DP-2", "loc
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -109,6 +111,8 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@DP-2", "loc
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -172,13 +176,13 @@ directory = "/home/bruno/.dotfiles/modules/config/wallpaper"
     interval_seconds = 900
 
     [wallpaper.default]
-    path = "/home/bruno/.dotfiles/modules/config/wallpaper/wallhaven-d52pk3.png"
+    path = "/home/bruno/.dotfiles/modules/config/wallpaper/frame.png"
 
     [wallpaper.last]
-    path = "/home/bruno/.dotfiles/modules/config/wallpaper/wallhaven-d52pk3.png"
+    path = "/home/bruno/.dotfiles/modules/config/wallpaper/frame.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/bruno/.dotfiles/modules/config/wallpaper/wallhaven-q62w8r.jpg"
+    path = "/home/bruno/.dotfiles/modules/config/wallpaper/frame.png"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/bruno/.dotfiles/modules/config/wallpaper/wallhaven-xl2w2v.jpg"

@@ -1,7 +1,10 @@
 { config, lib, pkgs, ... }:
 
 {
-  imports = [ ../../programs/opentubex-sync.nix ];
+  imports = [
+    ../../programs/opentubex-sync.nix
+    ../../programs/dufs.nix
+  ];
 
   # --- Boot (legacy BIOS) ---
   boot.loader.systemd-boot.enable = lib.mkForce false;
@@ -84,7 +87,7 @@
   systemd.services.phpfpm-nextcloud.unitConfig.RequiresMountsFor = "/mnt/hd1";
   
   systemd.services.tailscale-serve = {
-    description = "Tailscale serve: HTTPS -> Nextcloud, Forgejo and OpenTubeX sync";
+    description = "Tailscale serve: HTTPS -> Nextcloud, Forgejo, OpenTubeX sync and dufs";
     after = [ "tailscaled.service" "network-online.target" ];
     wants = [ "network-online.target" ];
     wantedBy = [ "multi-user.target" ];
