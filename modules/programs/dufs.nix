@@ -9,6 +9,7 @@ in
   environment.systemPackages = [ pkgs.dufs ];
 
   users.groups.dufs = { };
+  users.groups.music = { };
   users.users.dufs = {
     isSystemUser = true;
     group = "dufs";
@@ -17,7 +18,7 @@ in
 
   systemd.tmpfiles.rules = [
     "d /mnt/hd1/dufs 0750 dufs dufs - -"
-    "d /mnt/hd1/music 0750 dufs dufs - -"
+    "d /mnt/hd1/music 2750 dufs music - -"
   ];
 
   systemd.services.dufs = {

@@ -4,6 +4,7 @@
   imports = [
     ../../programs/opentubex-sync.nix
     ../../programs/dufs.nix
+    ../../programs/navidrome.nix
   ];
 
   # --- Boot (legacy BIOS) ---
@@ -87,7 +88,7 @@
   systemd.services.phpfpm-nextcloud.unitConfig.RequiresMountsFor = "/mnt/hd1";
   
   systemd.services.tailscale-serve = {
-    description = "Tailscale serve: HTTPS -> Nextcloud, Forgejo, OpenTubeX sync and dufs";
+    description = "Tailscale serve: HTTPS -> Nextcloud, Forgejo, OpenTubeX sync, dufs and Navidrome";
     after = [ "tailscaled.service" "network-online.target" ];
     wants = [ "network-online.target" ];
     wantedBy = [ "multi-user.target" ];
