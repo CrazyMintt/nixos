@@ -52,8 +52,6 @@
               home-manager.extraSpecialArgs = {
                 inherit inputs gui;
                 vars = userSettings;
-                hyprlandConfig =
-                  if gui then ./modules/hyprland/monitor/${hostName}-default.nix else null;
               };
             }
           ] ++ hostModules;

@@ -37,7 +37,7 @@ in
     # --- Notes ---
     obsidian
 
-    # --- Hyprland ---
+    # --- Theme ---
     bibata-cursors
     hyprshot
 

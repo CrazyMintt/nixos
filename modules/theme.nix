@@ -15,11 +15,6 @@
       xdg-desktop-portal-gnome
       xdg-desktop-portal-gtk
     ];
-    config = {
-      hyprland = {
-        "org.freedesktop.impl.portal.FileChooser" = [ "gnome" ];
-      };
-    };
   };
 
   fonts.fontconfig.defaultFonts = {
