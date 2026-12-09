@@ -80,27 +80,27 @@ in
         "Mod+F" = "window-toggle-fullscreen";
 
         # --- Workspace ---
-        "Mod+1" = "workspace-switch 1";
-        "Mod+2" = "workspace-switch 2";
-        "Mod+3" = "workspace-switch 3";
-        "Mod+4" = "workspace-switch 4";
-        "Mod+5" = "workspace-switch 5";
-        "Mod+6" = "workspace-switch 6";
-        "Mod+7" = "workspace-switch 7";
-        "Mod+8" = "workspace-switch 8";
-        "Mod+9" = "workspace-switch 9";
-        "Mod+0" = "workspace-switch 10";
+        "Mod+1" = "workspace-switch --index 1";
+        "Mod+2" = "workspace-switch --index 2";
+        "Mod+3" = "workspace-switch --index 3";
+        "Mod+4" = "workspace-switch --index 4";
+        "Mod+5" = "workspace-switch --index 5";
+        "Mod+6" = "workspace-switch --index 6";
+        "Mod+7" = "workspace-switch --index 7";
+        "Mod+8" = "workspace-switch --index 8";
+        "Mod+9" = "workspace-switch --index 9";
+        "Mod+0" = "workspace-switch --index 10";
 
-        "Mod+Alt+1" = "window-move-to-workspace 1";
-        "Mod+Alt+2" = "window-move-to-workspace 2";
-        "Mod+Alt+3" = "window-move-to-workspace 3";
-        "Mod+Alt+4" = "window-move-to-workspace 4";
-        "Mod+Alt+5" = "window-move-to-workspace 5";
-        "Mod+Alt+6" = "window-move-to-workspace 6";
-        "Mod+Alt+7" = "window-move-to-workspace 7";
-        "Mod+Alt+8" = "window-move-to-workspace 8";
-        "Mod+Alt+9" = "window-move-to-workspace 9";
-        "Mod+Alt+0" = "window-move-to-workspace 10";
+        "Mod+Alt+1" = "window-move-to-workspace --index 1";
+        "Mod+Alt+2" = "window-move-to-workspace --index 2";
+        "Mod+Alt+3" = "window-move-to-workspace --index 3";
+        "Mod+Alt+4" = "window-move-to-workspace --index 4";
+        "Mod+Alt+5" = "window-move-to-workspace --index 5";
+        "Mod+Alt+6" = "window-move-to-workspace --index 6";
+        "Mod+Alt+7" = "window-move-to-workspace --index 7";
+        "Mod+Alt+8" = "window-move-to-workspace --index 8";
+        "Mod+Alt+9" = "window-move-to-workspace --index 9";
+        "Mod+Alt+0" = "window-move-to-workspace --index 10";
 
         "Mod+Space" = "window-toggle-floating";
 
