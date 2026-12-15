@@ -60,35 +60,11 @@
     };
   };
 
-  services.nginx.virtualHosts."${config.services.nextcloud.hostName}".listen = [
-    { addr = "127.0.0.1"; port = 7556; }
-  ];
-  
-  services.nextcloud = {
-    enable = true;
-    package = pkgs.nextcloud35;
-    hostName = "server.tailf054ea.ts.net";
-    https = false;
-    datadir = "/mnt/hd1/nextcloud";
-    config.dbtype = "pgsql";
-    config.dbhost = "/run/postgresql";
-    database.createLocally = true;
-  
-    settings = {
-      simpleSignUpLink.shown = false;
-      trusted_domains = [ "server.tailf054ea.ts.net" "server" "100.68.184.70" ];
-      overwritehost = "server.tailf054ea.ts.net";
-      overwriteprotocol = "https";
-      trusted_proxies = [ "127.0.0.1" ];
-    };
-  };
 
   systemd.services.forgejo.unitConfig.RequiresMountsFor = "/mnt/hd1";
-  systemd.services.nextcloud-setup.unitConfig.RequiresMountsFor = "/mnt/hd1";
-  systemd.services.phpfpm-nextcloud.unitConfig.RequiresMountsFor = "/mnt/hd1";
   
   systemd.services.tailscale-serve = {
-    description = "Tailscale serve: HTTPS -> Nextcloud, Forgejo, OpenTubeX sync, dufs and Navidrome";
+    description = "Tailscale serve: HTTPS -> Forgejo";
     after = [ "tailscaled.service" "network-online.target" ];
     wants = [ "network-online.target" ];
     wantedBy = [ "multi-user.target" ];
@@ -100,7 +76,6 @@
       until ${config.services.tailscale.package}/bin/tailscale status >/dev/null 2>&1; do
         sleep 2
       done
-      ${config.services.tailscale.package}/bin/tailscale serve --bg --https=443  http://127.0.0.1:7556
       ${config.services.tailscale.package}/bin/tailscale serve --bg --https=8443 http://127.0.0.1:7555
     '';
   };
