@@ -5,6 +5,7 @@ let
   };
   spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.system};
   opentubex = inputs.opentubex.packages.${pkgs.stdenv.hostPlatform.system}.opentubex;
+  nori = inputs.nori.packages.${pkgs.stdenv.hostPlatform.system}.nori;
 in
 
 {
@@ -33,6 +34,7 @@ in
 
     # --- Media ---
     opentubex
+    nori
 
     # --- Notes ---
     obsidian

@@ -201,9 +201,28 @@
         "type": "github"
       }
     },
-    "opentubex": {
+    "nori": {
       "inputs": {
         "nixpkgs": "nixpkgs_3",
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1797995215,
+        "narHash": "sha256-bRI5zzJ6EhD6KZcJ8uWr5J/Bsh2nssxyEYh9xnLnOnA=",
+        "owner": "norifm",
+        "repo": "nori",
+        "rev": "e12a9de9008d61597bf5d42f6546a641ce1c7b84",
+        "type": "github"
+      },
+      "original": {
+        "owner": "norifm",
+        "repo": "nori",
+        "type": "github"
+      }
+    },
+    "opentubex": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4",
         "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
       },
       "locked": {
@@ -226,10 +245,32 @@
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",
+        "nori": "nori",
         "opentubex": "opentubex",
         "spicetify-nix": "spicetify-nix",
         "umbriel": "umbriel",
         "zen-browser": "zen-browser"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "nori",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797267994,
+        "narHash": "sha256-pE17kWMafXLEPPWqnKJI7JBbLxuxdnA8SSkUrhmpEcs=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "4740c1e9f7ac4f135d7944780e1e891f5605a9cd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "spicetify-nix": {

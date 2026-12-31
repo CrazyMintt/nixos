@@ -22,6 +22,8 @@
 
     opentubex.url = "github:OpenTubeX/nix";
 
+    nori.url = "github:norifm/nori";
+
     deploy-rs = {
       url = "github:serokell/deploy-rs";
       inputs.nixpkgs.follows = "nixpkgs";
