@@ -18,7 +18,7 @@
   users.users.bruno.packages = with pkgs; [
     hydralauncher
     protonup-qt
-    rpcs3
+    picard
   ];
 
   home-manager.users.bruno = { ... }: {
