@@ -17,6 +17,7 @@
 
     nnoremap <leader>vh :VimwikiGoto index<CR>
     nnoremap <leader>vm :VimwikiGoto Media/Media<CR>
+    nnoremap <leader>s :2,$ !sort -k 1<CR>
     '';
   
     plugins = [
