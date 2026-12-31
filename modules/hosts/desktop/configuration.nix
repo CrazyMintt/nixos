@@ -16,7 +16,6 @@
   services.xserver.videoDrivers = [ "nvidia" ];
 
   users.users.bruno.packages = with pkgs; [
-    hydralauncher
     protonup-qt
     picard
   ];
